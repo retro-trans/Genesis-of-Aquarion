@@ -1,0 +1,3 @@
+LICENSE-TOOLS.md -text
+LICENSE-TEXT.txt -text
+*.en.json text eol=lf

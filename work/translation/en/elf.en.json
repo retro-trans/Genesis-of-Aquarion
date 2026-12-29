@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "profile.000",
+    "sha256": "684abfff068add6477430245759fd8161ab478e6c60229a241d0093a2f5c0c7b",
+    "en": "Apollo"
+  },
+  {
+    "id": "profile.001",
+    "sha256": "b7e93bfa16eb934675d803fbcfded94c57e4d9833bb8cd92b3bcec1491f543bb",
+    "en": "Attack Up"
+  },
+  {
+    "id": "profile.002",
+    "sha256": "df0297dedd8ab38bdddb2f1a1f2ef1a839b2f670e9fa52839f5d724d9494f3e8",
+    "en": "Berserk"
+  },
+  {
+    "id": "profile.003",
+    "sha256": "c76d4c8e654c92cdfa38d907e41985f389e9d6d8c8d966c6c62874049ba3254e",
+    "en": "Mugen Punch"
+  },
+  {
+    "id": "profile.004",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.005",
+    "sha256": "0231a89dc1cf2ce5d1c90259230e8205484d2ebe2ea3be4fd17196aa360b4743",
+    "en": "Earth Splitter"
+  },
+  {
+    "id": "profile.006",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.007",
+    "sha256": "bf7421bae095f42b7f33bf5da62463589d570988a9af112c364a0b5f285676a2",
+    "en": "Moonlight Strike"
+  },
+  {
+    "id": "profile.008",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.009",
+    "sha256": "e1fac9d612edf6639c32e9410cd06daf0e7dd9a5c4c85faec19d86b71a978396",
+    "en": "Extend your fist to hit\nall enemies in line up\nto the locked target."
+  },
+  {
+    "id": "profile.010",
+    "sha256": "a1dfddc21badc27787f1c6746eda68606ad1f3652580ee2acc62f9dd4ba5a513",
+    "en": "Slam the heavy sword\ndown as if to split the\nground. Hit one enemy."
+  },
+  {
+    "id": "profile.011",
+    "sha256": "204b673e6290e0d912f59291a4c6ba5a6e5f6ba884e3f1a230e3ba91249aa5c7",
+    "en": "Spread the arm wings.\nHit all enemies in line\nup to the locked\ntarget."
+  },
+  {
+    "id": "profile.012",
+    "sha256": "277f8670cb309a5860a5fee5f05f06ff51ae79a46f857dfdb93a50f45a0a2cb5",
+    "en": "Male, 13\n\nOrphaned in the Great\nCatastrophe, this\nElement lived on the\nstreets with other\nchildren until DEAVA\ntook him in."
+  },
+  {
+    "id": "profile.013",
+    "sha256": "30bb9c94bf8415e22718afb3f305a5b0df7943ddb36321472d65ea2f44318dc9",
+    "en": "Male, 13\n\nSaid to be Apollonius\nreborn, Atlandia's\nmightiest guardian\nangel, he recalls no\npast life. Orphaned in\nthe Great Catastrophe,\nhe survived with\nfriends in harsh\nconditions. He has\nsharp instincts and\nsuperb sight and smell."
+  },
+  {
+    "id": "profile.014",
+    "sha256": "13f6d27136cfcc31cc8ed206e1088530ca2f1c66e44fbccf0944cdbc31d38df2",
+    "en": "Bare Hands"
+  },
+  {
+    "id": "profile.015",
+    "sha256": "de58b703d6b5a035264c33117af1f5c8d0b9eafe53cdf9b2e97cafd55ea3a2d3",
+    "en": "Heavy Sword"
+  },
+  {
+    "id": "profile.016",
+    "sha256": "ee9dd029e89bbe07aecaa7b8988a8b74fc5d850cc67ad732e4eb4a8d679dd0b3",
+    "en": "Armor Piercer"
+  },
+  {
+    "id": "profile.017",
+    "sha256": "1dbacd35579bf1241190017aba172d6a20bfbe7f93b7c5b20a7ffcfac5b1bc00",
+    "en": "Silvia"
+  },
+  {
+    "id": "profile.018",
+    "sha256": "5e83045ef78dd6cf0615f52f121fcbaec69aac25b5716b0d22de98ac8dee74e6",
+    "en": "Reduce Gravity"
+  },
+  {
+    "id": "profile.019",
+    "sha256": "984f4a94e8c1850b546d36ed4ee0571c178df638c6cb42016e1193eb7e05cb47",
+    "en": "Boost"
+  },
+  {
+    "id": "profile.020",
+    "sha256": "866f662e7aeb71fcd875aea8ac3fe865f77da31b362a91cc9c7e31ecb0f2a88d",
+    "en": "Grand"
+  },
+  {
+    "id": "profile.021",
+    "sha256": "9fdd26fb0fcebec33c87edba5dd5dcd017861c3cbe2eba576b51a256ae179a0f",
+    "en": "Compression"
+  },
+  {
+    "id": "profile.022",
+    "sha256": "62ee440d18690dd86334c74e71650f2dbce29c71c00fdeb71338d23f167b654b",
+    "en": "Angel Sword"
+  },
+  {
+    "id": "profile.023",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.024",
+    "sha256": "9f318c8a9b91c25803acec19d6b5403e66c8ad32e4696a4e53d398e53d11d87c",
+    "en": "Moonlight"
+  },
+  {
+    "id": "profile.025",
+    "sha256": "3f5cb559d0f175e10aa6449249e49772aa88c2c22731a900cc59e014f51a4b35",
+    "en": "Separation"
+  },
+  {
+    "id": "profile.026",
+    "sha256": "1a13a027d3da8a8db658791d37498cdfcd06de633f78d9f892d4fbd259bb0d58",
+    "en": "Rise. Form a powerful\nmagnetic field below.\nHit target and nearby\nfoes with telekinesis."
+  },
+  {
+    "id": "profile.027",
+    "sha256": "10da1a8aeeafec82fa51b485bf57a4980cceaf76aace5a23b9839aa45898f9fa",
+    "en": "Charge the sword with\nlightning. Hit the\ntarget and nearby foes."
+  },
+  {
+    "id": "profile.028",
+    "sha256": "853441df51fa20304aff74d6b6c75561e04c5c8bc89f865fb711f6e9a728e741",
+    "en": "Fire an arrow that\nsplits into a shower\nover the target and\nnearby foes."
+  },
+  {
+    "id": "profile.029",
+    "sha256": "b305d1ea502961f4b10cd6ba187e05bed416f5702e6ca8f347f2e778e1040d4e",
+    "en": "Female, 14\n\nSirius's younger\nsister. Raised as a\nprincess of old Alisia,\nshe's an Element with\ngreat strength and\ntelekinesis."
+  },
+  {
+    "id": "profile.030",
+    "sha256": "6acff11d7633dbc7ce58ee5b8b3987d67e742d24b57d3008ef5a4463990f391a",
+    "en": "Female, 14\n\nShe remembers a past\nlife as Celiane, a\nhuman warrior who fell\nin love with the fallen\nangel Apollonius in the\nwar 12,000 years ago.\nRaised as a princess of\nthe former Kingdom of\nAlisia, she's a\nheadstrong, romantic\ntomboy."
+  },
+  {
+    "id": "profile.031",
+    "sha256": "d4ec844729cc380f53aac2abc83acaeb554bb730b528c705c753106ecd7b0f86",
+    "en": "Alisian Fist"
+  },
+  {
+    "id": "profile.032",
+    "sha256": "ef9b7f6f08049b97f95570f90042b9bc7ea301b9734ec14f925a2de40760daf5",
+    "en": "Rapier"
+  },
+  {
+    "id": "profile.033",
+    "sha256": "ac17ae0e483ab92e21f81dd83b5cb9bcd80db33cc430538f1e79c6bbd4494b2d",
+    "en": "Rapid Fire"
+  },
+  {
+    "id": "profile.034",
+    "sha256": "70db8680e35be3ca1dba76524bff58e86c257722589d5e4bce1a8f157c9ed860",
+    "en": "Sirius"
+  },
+  {
+    "id": "profile.035",
+    "sha256": "57573a40ff4f5780e9c4db0a324b2ab7ca093beb487399eee5df7cfe81218b80",
+    "en": "Defense Up"
+  },
+  {
+    "id": "profile.036",
+    "sha256": "2bf84af3e42d57d330bb4e0b005a79aaa70e54794c3855af9540f28d565a6378",
+    "en": "Guard"
+  },
+  {
+    "id": "profile.037",
+    "sha256": "7cc257dd1192a3cb0dc7663147d14376679724ca41c42657f7cab5ed7951fdbc",
+    "en": "Desperanto"
+  },
+  {
+    "id": "profile.038",
+    "sha256": "6e6df7a2b7ba9e986597aaad5f1e9baa8d903174f51d08f294754f5a6ca87024",
+    "en": "La Rose"
+  },
+  {
+    "id": "profile.039",
+    "sha256": "ee1a2db2f1150ec5b16faa8ef7d0747096c355938d06cd327ecc1dc085ceed7c",
+    "en": "Zelotypia"
+  },
+  {
+    "id": "profile.040",
+    "sha256": "731203b80d5398f05f83602b92d939cb11f82e6af364814e06c75ced263d99fa",
+    "en": "Gladius"
+  },
+  {
+    "id": "profile.041",
+    "sha256": "2146b745615de24d378a5fd698e0328987970efd9e058870817d36a72b7b2c36",
+    "en": "Roaring Earth"
+  },
+  {
+    "id": "profile.042",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.043",
+    "sha256": "54441b16e3b4245ed7374865b2556c01eddc80e425cc5ad9e649be8db53deef5",
+    "en": "Throw a rose to open up\none enemy for a\npowerful uppercut."
+  },
+  {
+    "id": "profile.044",
+    "sha256": "a06ce13d3d0f3df275b71e979659d533202d9300e46bd3c1cae5f5d39aefaa50",
+    "en": "Channel hatred into the\nsword and strike all\nfoes in a line."
+  },
+  {
+    "id": "profile.045",
+    "sha256": "91c6d7916d4cd53eaf69112103d42ba2fe9238cd58e8509a1ac68aacfe83b164",
+    "en": "Plant a hand and leap,\nsending a shock wave at\nthe target and nearby\nfoes."
+  },
+  {
+    "id": "profile.046",
+    "sha256": "a5f29c75c69e65c5258f7353ac5c0a77d0a924c4fdb76859366b8fa4b1f6df4b",
+    "en": "Male, 16\n\nSilvia's older brother.\nRaised as a prince of\nold Alisia, he's an\nElement with sword\nskills and keen\nhearing."
+  },
+  {
+    "id": "profile.047",
+    "sha256": "3a9a35736dec98f2c7aacc67bbe97db9601372ee14d51d131c3ad8becea5ed59",
+    "en": "Male, 16\n\nSilvia's older brother\nreceived an elite\neducation as a prince\nof the former Kingdom\nof Alisia. A skilled\nswordsman with keen\nhearing, he adores\nbeauty in all its forms\nand sometimes recites\npoetry to himself."
+  },
+  {
+    "id": "profile.048",
+    "sha256": "ccdc3368499d555c7e1990919d0595702cb34cc0900b1ac86fead0ace3095415",
+    "en": "Alisian Arts"
+  },
+  {
+    "id": "profile.049",
+    "sha256": "4dfa450c5200b362c0903e41ca3cfd177dec10cb71738daafc28c8b60f02685a",
+    "en": "Long Saber"
+  },
+  {
+    "id": "profile.050",
+    "sha256": "5f73ea646e7133b442f8c8c0d21a240b4bbd7ede51b1455f3613b8bf3cd2d76c",
+    "en": "Scatter Shot"
+  },
+  {
+    "id": "profile.051",
+    "sha256": "171bcf3b6e8fb67eecec5ab2026b4cd6948e82a207e7bb4c72458024355a94f0",
+    "en": "Reika"
+  },
+  {
+    "id": "profile.052",
+    "sha256": "d61d40f20c92521777333cab084bc8034419dda7078feb8a1b40ec75c2d37671",
+    "en": "Find Weakness"
+  },
+  {
+    "id": "profile.053",
+    "sha256": "d578e71fe58e911e312ecd9865ca8f014f21ab326178f19ea8cde6726100949c",
+    "en": "Bad Luck"
+  },
+  {
+    "id": "profile.054",
+    "sha256": "fa02fd4db0ceb57ebae4731dd4e36d7a51e4f1023611f48701ded056a6fde21b",
+    "en": "Dragon Thunder"
+  },
+  {
+    "id": "profile.055",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.056",
+    "sha256": "7f1c71aa5f2b5a921d8eeab7b527c5c337ee3558586085feccd48f68caa65dc7",
+    "en": "Halberd Fury"
+  },
+  {
+    "id": "profile.057",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.058",
+    "sha256": "501e679b5241e683a6b51d33d04244c354e27d737ee3eff4f7f3e8c9315331fe",
+    "en": "Arrow Focus"
+  },
+  {
+    "id": "profile.059",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.060",
+    "sha256": "dd95bd4dc4ca1ca74791cee21767f8a546c05bc3d88e4d36e509e1708a91a663",
+    "en": "Strike repeatedly, then\nfinish with an even\nstronger blow. Hit one\nenemy."
+  },
+  {
+    "id": "profile.061",
+    "sha256": "3a9cba7a4279f705e49fde8e40048beee049c4e8cfd9244f4264ea056780a8a1",
+    "en": "Slam the spear down.\nThe shock wave hits all\nfoes in line up to the\ntarget."
+  },
+  {
+    "id": "profile.062",
+    "sha256": "c2688140d2d1fa098c4b34139702eb4d5afe0b4daaae1441c30c31a4a0b05e0f",
+    "en": "Fire a bundle of\nspirit-charged arrows\nat all foes in a line."
+  },
+  {
+    "id": "profile.063",
+    "sha256": "c9d855de7c3fc8b3bb4957c930886a55306b0e79f32797c0ffd0678e125fd477",
+    "en": "Female, 15\n\nAn exceptional Element\nwho ranks near the top\nin academics and\ncombat. She can read\nthe history of objects\nthrough psychometry."
+  },
+  {
+    "id": "profile.064",
+    "sha256": "41fc8a01c62dea2ae7e0343ba8e99285ea3dc15a7f84ce03a2afe6787aa064f1",
+    "en": "Female, 15\n\nShe calls herself a\nmagnet for misfortune.\nShe's a top student and\nfighter, but constant\nbad luck holds her\nback. Perhaps it's her\nstrong psychic\nsensitivity. For all\nher talent, strange\naccidents and trouble\nfollow her everywhere."
+  },
+  {
+    "id": "profile.065",
+    "sha256": "64109532d4f287afc6fa868415b738a4f74723771c29017d126a802d6fa81f16",
+    "en": "Sky Fist"
+  },
+  {
+    "id": "profile.066",
+    "sha256": "40f2eb7e2d5e398ef2836d2bdbd3ba1e2d1c1ba9f1fa21ad570c67a8a6c045fd",
+    "en": "Twin Dragons"
+  },
+  {
+    "id": "profile.067",
+    "sha256": "2a4e23cb977e203ae1afa796519730da1cfd0a4ae2a7502ee4642e1119c04173",
+    "en": "Light Shuriken"
+  },
+  {
+    "id": "profile.068",
+    "sha256": "9ec81a4329312019359276a8dfbd9505ff585492a259e35298e79606e1bdbe0d",
+    "en": "Pierre"
+  },
+  {
+    "id": "profile.069",
+    "sha256": "89a97dd6716f0696a188ae503b702cd6f1ca6a512db40fdefdc8c2e22eddf422",
+    "en": "Speed Up"
+  },
+  {
+    "id": "profile.070",
+    "sha256": "c67a994a306ecc6dfb19bccf673f26237c022a0e1d77dc3ca1ba7641b9d46c2d",
+    "en": "Super Speed"
+  },
+  {
+    "id": "profile.071",
+    "sha256": "4cc9ccbbaea31b087aba24eb0e823d3a4abb3674df29145ca95512ac0970cad7",
+    "en": "Passionate Brazilian"
+  },
+  {
+    "id": "profile.072",
+    "sha256": "8c93457bbad9b4001c5e74ce732b1063e40378125f0ed24390510b41d093aacb",
+    "en": "Dance"
+  },
+  {
+    "id": "profile.073",
+    "sha256": "f57439074ad95b49977caf6409aa42d9bc7afd761bc4e44d9012d7e62a7543e4",
+    "en": "Blazing Fire"
+  },
+  {
+    "id": "profile.074",
+    "sha256": "f480aba116328d04b135d302afc9f79d414d6049bb2970c123dd557340becc8c",
+    "en": "Goal"
+  },
+  {
+    "id": "profile.075",
+    "sha256": "384b83a1bba626be5dacc647c52f741c2651fbbc518fd39f546355fd0756c319",
+    "en": "Glorious Stoppage"
+  },
+  {
+    "id": "profile.076",
+    "sha256": "93990391fb483f7df8c15f1abf7aa84aa1252e026bcd34cdbd9b98a50103977c",
+    "en": "Time Shot"
+  },
+  {
+    "id": "profile.077",
+    "sha256": "877abeabc3efd3399d3d3797c75d4ae4dcf7dcd5687f387a19c0f5a269251d7c",
+    "en": "Spin like a\nbreakdancer. Hit the\ntarget and nearby foes."
+  },
+  {
+    "id": "profile.078",
+    "sha256": "8530a4713caabdf604c8782785c610d79c6ac744fe681dceb44727c41568ba56",
+    "en": "Kick a fireball from\nyour foot at all foes\nin a straight line."
+  },
+  {
+    "id": "profile.079",
+    "sha256": "135e3ff9acc06046838d3a4951ddc5646208004f3d1235f0799483522f73abfe",
+    "en": "Bicycle-kick a ball of\nlight at the target and\nnearby foes."
+  },
+  {
+    "id": "profile.080",
+    "sha256": "d3dc5bbd10b77b5304691f04e674bcd79e3fc91c633ee020bac6e141a91e0e7f",
+    "en": "Male, 17\n\nCheerful and good at\nevery sport, he's a\nhuge hit with the girls\non the second team\nthanks to his charm and\nattentiveness. He's an\nElement who controls\nfire."
+  },
+  {
+    "id": "profile.081",
+    "sha256": "ea7381e6b530e8f89d88c25236bee75d306f9b9efd9f71001d2cb8ceee173798",
+    "en": "Male, 17\n\nCheerful and good at\nevery sport, he's a\nhuge hit with the girls\non the second team\nthanks to his charm and\nattentiveness. He\nplayed pro soccer for a\npopular team until the\nMythic Beasts took all\nhis teammates and the\ncrowd during a match."
+  },
+  {
+    "id": "profile.082",
+    "sha256": "777d7e409cf15ca072598b7988bfa877fa860d283f52307e73fac295055f2b30",
+    "en": "Fire Capoeira"
+  },
+  {
+    "id": "profile.083",
+    "sha256": "b47086834b5c7f66295953ca487c9a1f987aee9cd5e2b80d1ee762e180b12411",
+    "en": "Fire Foot"
+  },
+  {
+    "id": "profile.084",
+    "sha256": "6b82d9fe1a4737ad3e69125c73c16dda0ac57a3ba187293b5dcc55747105ec65",
+    "en": "Leg Cannon"
+  },
+  {
+    "id": "profile.085",
+    "sha256": "8c501bf69efb40d1fa974b09064065f0dca48d903bd9b8c061a01365ab2f2bd6",
+    "en": "Rena"
+  },
+  {
+    "id": "profile.086",
+    "sha256": "8ea2b11eac489d87df3ecb526206a110a19e77ee2f01d01de975e46174301342",
+    "en": "Drain HP"
+  },
+  {
+    "id": "profile.087",
+    "sha256": "f9f6a38b2a638337a986d3967956988bb3d3bd4bbb20e792b456337627224557",
+    "en": "Regeneration"
+  },
+  {
+    "id": "profile.088",
+    "sha256": "b0f6fffd037207edf3a829e4aef10af0ff01ace264beafa84ee27a549ef7cb5a",
+    "en": "Vampire Cross"
+  },
+  {
+    "id": "profile.089",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.090",
+    "sha256": "b917e37db61875039bd1c41b9a7186b4da8b199e59f8737cfc69e3078791075e",
+    "en": "Eternal Sanctuary"
+  },
+  {
+    "id": "profile.091",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.092",
+    "sha256": "7996a6aac2fb0a65858a4c448b096fdbc0176ecfee5c83f3c06fc4a26ad72098",
+    "en": "Moonlight Drop"
+  },
+  {
+    "id": "profile.093",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.094",
+    "sha256": "2b8ed53ed72a8b44391cc38779744c084d73b833bcb981f013c1a91463863de6",
+    "en": "Pierce the enemy with a\ntentacle and drain its\nlife. Hit one enemy."
+  },
+  {
+    "id": "profile.095",
+    "sha256": "3ddb2682358c5c7c6b3a8abcc44ea427e509be507d22c8b9a5bb01220c506a05",
+    "en": "Cloak yourself in\ndarkness. Hit the\ntarget and nearby foes."
+  },
+  {
+    "id": "profile.096",
+    "sha256": "229c28a8b12ea72150f19466610113048b16175d3cac488845abe01f3b11cff2",
+    "en": "Hurl a giant boomerang\nat the target and\nnearby foes."
+  },
+  {
+    "id": "profile.097",
+    "sha256": "c4ac0744965df299611fd6aa0e6d6d84b5653cd9d0b354be5a33c88ebef90c31",
+    "en": "Female, 11\n\nDEAVA's seer has strong\npsychic powers. She\nsenses people's\nfeelings in the shapes\nand colors of their\nauras. She usually uses\na wheelchair."
+  },
+  {
+    "id": "profile.098",
+    "sha256": "0db6f44075f452e42fc7330c60353db56274b1cb27757d558592bd47f77f907b",
+    "en": "Female, 11\n\nHer extraordinary\nvision lets her sense\nspace and matter\ndirectly, beyond what\nher eyes can see by\nreflected light. Much\nabout this Element\nremains a mystery."
+  },
+  {
+    "id": "profile.099",
+    "sha256": "d439c42746eebd9c24fd7eb4a164ab203a288516c31ca45b5047879274467243",
+    "en": "Aura Whip"
+  },
+  {
+    "id": "profile.100",
+    "sha256": "c3f7b77cb8eab04a36fbf90e257f9ffb8dbda2622b61d7d3aaeebf47eedbc1a4",
+    "en": "Aura Claw"
+  },
+  {
+    "id": "profile.101",
+    "sha256": "b0542acd6f996b6261de95449fb2ae1438a9664c2d7cd66ff1a7c2810f0ab804",
+    "en": "Boomerang"
+  },
+  {
+    "id": "profile.102",
+    "sha256": "5ba9899da92efe6e2ed931f9db296b02a331e58938b3bcf7df879993178f67f2",
+    "en": "Tsugumi"
+  },
+  {
+    "id": "profile.103",
+    "sha256": "26344dea52066bb1793dee4a592665a945585b1b504c8c15c9b648d1a11c0ae2",
+    "en": "Chain Blast"
+  },
+  {
+    "id": "profile.104",
+    "sha256": "ca7dc57dde4ef0d9ec51a709e91c0e60e908ea6c9940688cff83d4c2853f1145",
+    "en": "Bullet Time"
+  },
+  {
+    "id": "profile.105",
+    "sha256": "a2c4233ad59373c23f13ef8824da14057f950b5368b887ec837b1d41a43ef545",
+    "en": "Heart Crash"
+  },
+  {
+    "id": "profile.106",
+    "sha256": "6879814164a229d01a9cf5362ac30fe8fb5fdde3dc0484505e8a4b03a0124723",
+    "en": "Breaker"
+  },
+  {
+    "id": "profile.107",
+    "sha256": "b9eb06bd995a8f32d2a3b6d68db80cbb3221364880a6fb0fadc6419dd31ed2d0",
+    "en": "Hammer Grenade"
+  },
+  {
+    "id": "profile.108",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.109",
+    "sha256": "622c1942a2578129f1cb8e301416e11a889e2fbc07fc6cca94fb9640ce000de9",
+    "en": "Blast Kick"
+  },
+  {
+    "id": "profile.110",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.111",
+    "sha256": "8bbfb5d3aed1ad6ff3b0567714a3267dafd55d7405515ab1d0b7a257a88d9a22",
+    "en": "Blast one enemy away\nand send explosive\nenergy into its body."
+  },
+  {
+    "id": "profile.112",
+    "sha256": "533b23549086c918782838ecc710911ae0629d063be59a766d1cc92ef766e72e",
+    "en": "Throw a bomb-rigged\nwrench at the target\nand nearby foes."
+  },
+  {
+    "id": "profile.113",
+    "sha256": "da35df443ce05b7d69bbaba9da4abed2a3ff1f17a0a77c0fa9b5ba8f915ed78c",
+    "en": "Drive your foot into\none enemy and fire its\nVulcan point-blank."
+  },
+  {
+    "id": "profile.114",
+    "sha256": "3deab382740a2f540fb85939f4331957fb4886011635d4ac2d566696e28aad1b",
+    "en": "Female, 15\n\nA new student at\nElement School with a\nknack for fixing\nmachines. She's clumsy\nand slow, but innocent\nand carefree."
+  },
+  {
+    "id": "profile.115",
+    "sha256": "88b620839b447aa528534fc7ba907b794841da8ec2800ee199c63a76a9c73aeb",
+    "en": "Female, 15\n\nShe's good at fixing\nmachines. Clumsy and\nslow, she's also\ninnocent and carefree.\nShe seems shy but is\nquite precocious. She\nlooks up to Reika, an\nolder student. She's an\nElement who can cause\nexplosions."
+  },
+  {
+    "id": "profile.116",
+    "sha256": "d1ea51b9941a9eed667db0b2783bdb20638d5f480127e4681aa81ef4a134cc29",
+    "en": "Glasses Punch"
+  },
+  {
+    "id": "profile.117",
+    "sha256": "bfbcce12c879d7b5ac1dd2f8b67126d16b4710f83c248643197121a3a6a463c0",
+    "en": "Giant Wrench"
+  },
+  {
+    "id": "profile.118",
+    "sha256": "ba624b8f15d7a73548cdac1c593ec7bd25763803eab09d838f1a61fe0cbcab62",
+    "en": "Grenade"
+  },
+  {
+    "id": "profile.119",
+    "sha256": "6e3e0c44647701d30da069ca2024837d504d7894ee09146ffd236cc641d5e78e",
+    "en": "Jun"
+  },
+  {
+    "id": "profile.120",
+    "sha256": "1127b8bcb5089a2c48b5b361bb58c7fbb660df5558b6e79780e4bc2483af18de",
+    "en": "Radar Range Up"
+  },
+  {
+    "id": "profile.121",
+    "sha256": "02a1b571fd29b25955339a6718425039934136f6291396337f059a73b3d75db9",
+    "en": "Internal Blast"
+  },
+  {
+    "id": "profile.122",
+    "sha256": "e382e72edb680a9f897bbce1f42b18db5a38323762f180578fe0a5a1bb73a6f0",
+    "en": "Radiance"
+  },
+  {
+    "id": "profile.123",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.124",
+    "sha256": "09d85a392d6076881606cabfbba93b56b4b37f784f2e1254e0b764b483d79f2d",
+    "en": "Spirit Lens"
+  },
+  {
+    "id": "profile.125",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.126",
+    "sha256": "3743e46774fc63c1b0751edaf8ec9afc9e0fc0077df4b60df30e4a76aa9732bc",
+    "en": "Mega Laser"
+  },
+  {
+    "id": "profile.127",
+    "sha256": "a8e774a529ecac8cd402f40263e3be8f3998c6a4fd734961cf0ad590e2926d6a",
+    "en": ""
+  },
+  {
+    "id": "profile.128",
+    "sha256": "5bf4b9f304ca602582a87ac0ee337908a67cb044b89629744c15a2243f08c924",
+    "en": "Fire a wide laser. Hit\nevery enemy in a\nstraight line."
+  },
+  {
+    "id": "profile.129",
+    "sha256": "9513ee1073fe47e2316976a8dd3017ffc7a8a59fbfff79c8b2bbb693d63f65b0",
+    "en": "Fire a precision cannon\nshot at one enemy in\nyour sights."
+  },
+  {
+    "id": "profile.130",
+    "sha256": "5bb29b54b05ec810205932fb3fc7bb474020d058fe5b00f64c868bac1256229d",
+    "en": "Transform the arms and\nfire a huge laser at\nall foes in a line."
+  },
+  {
+    "id": "profile.131",
+    "sha256": "b1612883d566b36feb4793059b1b4ac5fe5479c61130f4ac24f0810c9e46b4d0",
+    "en": "Male, 14\n\nA new student at\nElement School. He's\nbrilliant and a genius\nat hacking. He knows a\nbit about everything\nand once he starts\nsharing trivia, he\ncan't stop."
+  },
+  {
+    "id": "profile.132",
+    "sha256": "5dbdf33dba91ba1f184dba900314325a1335ea8e79762e162475e0a973377e27",
+    "en": "Male, 14\n\nA brilliant hacker who\ncan threaten even the\nhighest levels of\ngovernment. This\nElement can project\nmental images onto film\nor digital screens."
+  },
+  {
+    "id": "profile.133",
+    "sha256": "cee79c5363872083cfc8c11b114d0949b711931290c3ab81b2fc8e323e3896c1",
+    "en": "Vulcan Fire"
+  },
+  {
+    "id": "profile.134",
+    "sha256": "0d8f7fa38243c74de871faf11f9c0d86d1cf8d6818ab5abd770672a7088e27e0",
+    "en": "Beam Sword"
+  },
+  {
+    "id": "profile.135",
+    "sha256": "cac49d202e4fa36b68a48f3ee3d094882a8fe396b2a0200f6fcb46b3639b359e",
+    "en": "Beam Shot"
+  },
+  {
+    "id": "voice.000",
+    "sha256": "1c2be93dea862b82c4e2c124d61ad2976504904a54c680d49d1d164b06ba58ba",
+    "en": "Leave it to me!"
+  },
+  {
+    "id": "voice.001",
+    "sha256": "8252791638762c92ccf8c410f8ef2c7d3078e24bdd139d93ea67c228f23d9fb9",
+    "en": "I can handle this myself!"
+  },
+  {
+    "id": "voice.002",
+    "sha256": "558ca117dca38e7c97ef88a2373343e4c922554eff0b1aca54ed58957f54e91d",
+    "en": "What? I'm stuck with Princess\nDumbass?!"
+  },
+  {
+    "id": "voice.003",
+    "sha256": "0f192f73c74ddd6037f9c50fc5ab7069aba82d0c294f963d6dd163acc656dd3a",
+    "en": "Hey! Why can't I pilot?!"
+  },
+  {
+    "id": "voice.004",
+    "sha256": "26f07c62bb4698e9ca2b493f8523e5c80511a26fc6e691e48aec03d59060dccf",
+    "en": "I'm ready whenever you are!"
+  },
+  {
+    "id": "voice.005",
+    "sha256": "8e243e8d253d6f18906f910d523df6e5163a79883c57efa50d111931589f0d3d",
+    "en": "Finally, my turn, huh?"
+  },
+  {
+    "id": "voice.006",
+    "sha256": "decffd970c37fc91b24572af8fbe793a0d17a1bc41d98eb92c7953e84c26669f",
+    "en": "Princess Dumbass again?!"
+  },
+  {
+    "id": "voice.007",
+    "sha256": "b09f97442c19a5aac3c6f3d58066755ea7a818f77744e3d159f70b4621d72ef0",
+    "en": "Aw, man. What a drag..."
+  },
+  {
+    "id": "voice.008",
+    "sha256": "acec35d478da5073f169237fc39c64f4775fd015ba92f4cbcc83893566926fb8",
+    "en": "Forget Princess Dumbass. Pick\nme!"
+  },
+  {
+    "id": "voice.009",
+    "sha256": "9c3246360f5818c2378c6cffefddda4f6e25b4551c059cc57094f0df2351a599",
+    "en": "Don't get left behind!"
+  },
+  {
+    "id": "voice.010",
+    "sha256": "aaccd8a6d80390dda34695149cb06633505aa0232f38981a1fcc2fd3e2074f14",
+    "en": "Let's give it all we've got!"
+  },
+  {
+    "id": "voice.011",
+    "sha256": "b959936732af0cdf31f9bcf3bddf5f5c80483b4e407a2d560ce4dfa6adfa9ea0",
+    "en": "I'm counting on you guys!"
+  },
+  {
+    "id": "voice.012",
+    "sha256": "982de7f463f3042c19163b4b21afee00212667675e7369155d060c784bf933f6",
+    "en": "Rena, are you sure you're up to\nthis?"
+  },
+  {
+    "id": "voice.013",
+    "sha256": "940187eaafd79b053d118754f0c2831224c8820cafffa209fe6fdd6b302d7a3e",
+    "en": "Hey! You'd better not lose to\nthose jerks!"
+  },
+  {
+    "id": "voice.014",
+    "sha256": "bf503c61ab6a7f16ce7b49236e754753e28869ae8b6c47f31b946ff51737ffcc",
+    "en": "It's up to you. I'll be waiting\nright here."
+  },
+  {
+    "id": "voice.015",
+    "sha256": "3ba6e804110fd621e1a8ccfa5d0e15117f4e2c097df6668a266be16900f2591c",
+    "en": "Leave it to me!"
+  },
+  {
+    "id": "voice.016",
+    "sha256": "d944a9c077e75b43e6ae18c620d722cadd1c1bfe91ae41036eff4a18e5d83eb2",
+    "en": "Yes! I get to go with my\nbrother!"
+  },
+  {
+    "id": "voice.017",
+    "sha256": "4e316b129d181395044921a3e40cb4390d9738dfb11199d00c9e6ba928de22f4",
+    "en": "Hey! Why are you letting that\nanimal pilot?!"
+  },
+  {
+    "id": "voice.018",
+    "sha256": "a67f9d47c1e62e501dc009802e42f28d8e5f9f601c2b6d558d29737032d363b4",
+    "en": "Reika's going too? I hope\nnothing bad happens."
+  },
+  {
+    "id": "voice.019",
+    "sha256": "1692b91cc29b3398e063bdbef60d5544cb96271f58d6b6fa2e0473a220c8568b",
+    "en": "Aww, what a shame."
+  },
+  {
+    "id": "voice.020",
+    "sha256": "7805753ecac7cc9b02a0bd9c1d0b39f380e27e881e2e0ba972441aab3ba65946",
+    "en": "Sirius... Please be careful."
+  },
+  {
+    "id": "voice.021",
+    "sha256": "27845f43b81bcae92e823eb7241a77fcbf6d599c9129d04d07e5aefaae181825",
+    "en": "Why would you pick that animal?!"
+  },
+  {
+    "id": "voice.022",
+    "sha256": "0f291176aa009ceb1247f48f2d7017fa5573fa730220a5bbda97727ae3e4c60e",
+    "en": "Why did it have to be Reika?!"
+  },
+  {
+    "id": "voice.023",
+    "sha256": "8735e2674fd7a674f235391f232f062e2d2ea23087c439c8588e3debcac16993",
+    "en": "Time to go!"
+  },
+  {
+    "id": "voice.024",
+    "sha256": "67992cf1620629f2c8abdc9a0600a668bb8c3a2332a1530296a89a04e19f6eb5",
+    "en": "Sirius... Let's give it our\nbest!"
+  },
+  {
+    "id": "voice.025",
+    "sha256": "f1c1769c818a8b1cf1d68e7a4a94a10fc0fe4843ad000f0bdc0a3781fbb3be22",
+    "en": "What?! I'm going with Apollo?!"
+  },
+  {
+    "id": "voice.026",
+    "sha256": "abc3b6fed59409fe8c67ec9e6b0ed004c7920af82a1c9f98b8ede9764eb34c79",
+    "en": "What?! I'm going with Reika?!"
+  },
+  {
+    "id": "voice.027",
+    "sha256": "818a46899f618dbf8206db0def4968741a8ca0a062da22b12d6227cd75788f86",
+    "en": "Be careful, everyone."
+  },
+  {
+    "id": "voice.028",
+    "sha256": "de3f8a2177a4ed3c433b52d075573ecc417ee745f3a8cd175f40a458e5a9a757",
+    "en": "Sirius... You can do it!"
+  },
+  {
+    "id": "voice.029",
+    "sha256": "7eb8468913548f18a86009f7cd6d0f8965732d9cdfd3065fbefb636a62a35c1f",
+    "en": "Ugh! Why Apollo?!"
+  },
+  {
+    "id": "voice.030",
+    "sha256": "894457fd7af1fd08d380c3d1fdab7bdf3096f3af68f25bd3e86cff72afe95e22",
+    "en": "Why do I have to stay behind?!"
+  },
+  {
+    "id": "voice.031",
+    "sha256": "89a833f7ea2c4f2d15daa0118631aabe76c5585e72408a7d66b71e0f2f9d0fb4",
+    "en": "Come on, let's hurry!"
+  },
+  {
+    "id": "voice.032",
+    "sha256": "85a8e4fe29f443c57ed4910523a89af999f2a63f630ac9ef749254260f6a4983",
+    "en": "Let's go, everyone!"
+  },
+  {
+    "id": "voice.033",
+    "sha256": "3a5bd7edbda33828e8d90c545a4d3841d842efc2d00bd7a7234638e97ab424fc",
+    "en": "Good luck..."
+  },
+  {
+    "id": "voice.034",
+    "sha256": "64e754fa43ad48b467359568f11043774d1cc290727a658109ddab5c7f138c8d",
+    "en": "I'm counting on you. Good luck."
+  },
+  {
+    "id": "voice.035",
+    "sha256": "bd7838fd22fc583a9d1e3acfa6098221f0544a287e0f5fbc2c08e5a008da5e64",
+    "en": "You can count on me."
+  },
+  {
+    "id": "voice.036",
+    "sha256": "11534920971a781aacda7692369b84b11cfc8badb609dddc89a39343cff497c4",
+    "en": "Deputy Commander, I find this\npairing rather inelegant..."
+  },
+  {
+    "id": "voice.037",
+    "sha256": "26a265db10be3258b1b7de3ee082c2676c867128161754a05e1022eb371c6a98",
+    "en": "Reika, stay calm and you'll be\nfine."
+  },
+  {
+    "id": "voice.038",
+    "sha256": "3d56ff1b4ffc8ef3c6ddb12c72cfbd78d7ccb8927a24202e7d905d89b6103dab",
+    "en": "I disagree... but orders are\norders."
+  },
+  {
+    "id": "voice.039",
+    "sha256": "2047a39c5eedd8921697d584d41bac1e27523bbc3db6c86ddc72a60aa2358f49",
+    "en": "This pairing offends my sense of\nbeauty..."
+  },
+  {
+    "id": "voice.040",
+    "sha256": "d6f7e5dd859b2bf23d4e3bab6b773df809d1b99791dcb94f1d203c96a67d3446",
+    "en": "Reika, I know you're up to the\ntask."
+  },
+  {
+    "id": "voice.041",
+    "sha256": "ea005204b90aeb90e3f3d97ca9138721132ac618a2fa2bf2894dab1f2428512d",
+    "en": "You can count on me."
+  },
+  {
+    "id": "voice.042",
+    "sha256": "d58df145eb911f601b180e04cd526a3b65aba764f3cf594e9aade77342e209d1",
+    "en": "It lacks beauty..."
+  },
+  {
+    "id": "voice.043",
+    "sha256": "a6557f0d0a173250659428cbf90bceb413c9ff172c395f377ae8f08a293274e1",
+    "en": "Reika, I believe we'll work well\ntogether."
+  },
+  {
+    "id": "voice.044",
+    "sha256": "ae6dec1d752eab88ba990f6fbd14b57babf6113b745989ed919e17fb7a58a738",
+    "en": "Why was I passed over...?"
+  },
+  {
+    "id": "voice.045",
+    "sha256": "bde3328bc72cb33be127fcf33b16cf7d37a5206fcf04db1f1910f98c0d5e36ae",
+    "en": "...It's hardly beautiful, but so\nbe it."
+  },
+  {
+    "id": "voice.046",
+    "sha256": "9a8beabc90ed8fefba785f893867a639089bf4ab13f0a877feade6f4bcf86d01",
+    "en": "Take care, Reika."
+  },
+  {
+    "id": "voice.047",
+    "sha256": "b5b5598f93841259468cb542e0e61e43bebb616d53fa4bb8f8df5e00f72c68d6",
+    "en": "I'm counting on all of you."
+  },
+  {
+    "id": "voice.048",
+    "sha256": "d8e9e7d0a61c6270216711512a8b4ec61b64ed2c385f5ccfedf3566d3a3eaf15",
+    "en": "You're in good hands with me."
+  },
+  {
+    "id": "voice.049",
+    "sha256": "b8225a78c960daf0d1da5410138e61b4d85b3d4f4b5d3ef981e736d71014e3d9",
+    "en": "On the name of House Alisia, I\nswear we'll win!"
+  },
+  {
+    "id": "voice.050",
+    "sha256": "175707af0f7ac468267c714a1e9200cc15f6bd8c86646c314dbf404ca16fbbcb",
+    "en": "If those are my orders, so be\nit."
+  },
+  {
+    "id": "voice.051",
+    "sha256": "8a0728edeb10049b4014f96b4003a22e844e8bc8149a92868bc3e1f9e97f2ea7",
+    "en": "We'll be fine. We're of one\nheart. I trust you all."
+  },
+  {
+    "id": "voice.052",
+    "sha256": "3f33f59d39d4883c27a7cdc5ee61c407385c3f88d250515dddb69548205984bc",
+    "en": "Leave it to me."
+  },
+  {
+    "id": "voice.053",
+    "sha256": "ce0a23d0f530486d576a9c58976eb1061fe529f0102d72f06e8d9a2acd2ea386",
+    "en": "Kickoff time!"
+  },
+  {
+    "id": "voice.054",
+    "sha256": "a175feeb47805fe6bd202e5d550a7435e8b9fc9cb1422c86efe18427359c7643",
+    "en": "Hah! I'm stuck with His Royal\nHighness?"
+  },
+  {
+    "id": "voice.055",
+    "sha256": "ac564e20ec0461a327ec42277232f39ddd8614d2e000e0c56a14713fc3423f03",
+    "en": "I'll take the lead and go easy\non you, Tsugumi."
+  },
+  {
+    "id": "voice.056",
+    "sha256": "9485e1ad3eb909d69b16a5b98b9d1b107b2e73066143d5a840469b4c9948fded",
+    "en": "Aw, man! I'm on the bench?"
+  },
+  {
+    "id": "voice.057",
+    "sha256": "3281befc6efd6b20f1e86004ed93bd62050dd3bf8d0e6298b0d1b68ca3df8963",
+    "en": "It's not like he's any better\nthan me..."
+  },
+  {
+    "id": "voice.058",
+    "sha256": "1355647d696a65ccef78810ecf2d7a8a2f0972eedb34ba8898920e5344e41d74",
+    "en": "Tsugumi! Go get 'em!"
+  },
+  {
+    "id": "voice.059",
+    "sha256": "e57d4644d919f5a2d226bfb280d8b9fef1a122097c982543472b2fdbc7b45478",
+    "en": "..."
+  },
+  {
+    "id": "voice.060",
+    "sha256": "749d175f706cdceccaeebbca38c01264746ea0e04a24211f9233796d4a22fe21",
+    "en": "That goal's mine!"
+  },
+  {
+    "id": "voice.061",
+    "sha256": "aeda81c14b55256823c7d43dfc8202f41b0831d23773ef973ce49a1f37f94f84",
+    "en": "All right, let's do this!"
+  },
+  {
+    "id": "voice.062",
+    "sha256": "009cad793e7b535cae53a6326c85b4f570f05f0393c9cd43bd0980f53d557273",
+    "en": "Hey, Prince! Doze off and I'll\nleave you in the dust!"
+  },
+  {
+    "id": "voice.063",
+    "sha256": "317480125ec4e70194d2e51543fe1547c849c9f13d612686a071f6f8d2716bae",
+    "en": "Heh heh heh. I get to merge with\nTsugumi!"
+  },
+  {
+    "id": "voice.064",
+    "sha256": "5394a5756977353575de989f21e13ec7a81e743e1b5a07eca547d70808d0524b",
+    "en": "Seriously...?"
+  },
+  {
+    "id": "voice.065",
+    "sha256": "a2a97a9e1b1476a3eaf2b78fbc9398b17e3c28104d576145a40f0a3a92daa8a7",
+    "en": "Tch. What does rank have to do\nwith skill...?"
+  },
+  {
+    "id": "voice.066",
+    "sha256": "93b271d394cf3e0fc85b3f35f793b855f474cfaca4d1db69ca3871286d068d77",
+    "en": "Too bad. I was hoping to merge\nwith Tsugumi."
+  },
+  {
+    "id": "voice.067",
+    "sha256": "a336637aae50d348cc6079c31bec5673b5160725a85ee990fe5cfb4e96564890",
+    "en": "Trust me. I'll score the winning\ngoal!"
+  },
+  {
+    "id": "voice.068",
+    "sha256": "57f2280a61d892fe40b99de485ea4a3b81b0fafe27c1921f95c9c91ad6570bb4",
+    "en": "Even on the bench, we're one at\nheart. I'm counting on you!"
+  },
+  {
+    "id": "voice.069",
+    "sha256": "c0835a8bf5482d801f71c9193e3247d62fb4c37a195428e94782111a797bfd81",
+    "en": "Am I really up to this...?"
+  },
+  {
+    "id": "voice.070",
+    "sha256": "553a26480e6c3f0dea0c5629cc9f373b596034ece3136a23654698a9f1985295",
+    "en": "Why me?"
+  },
+  {
+    "id": "voice.071",
+    "sha256": "5bdcd68afa78bfd797fea9c5c3a1f474a56d2a9ca2d7b3917d653cede55c73c8",
+    "en": "I'd better stay behind..."
+  },
+  {
+    "id": "voice.072",
+    "sha256": "72d48db8c0f931c9bcc1baaa5607c2f6753b4a8f02115bcee502e5b144aad0f4",
+    "en": "If I go, I'll just get in\neveryone's way..."
+  },
+  {
+    "id": "voice.073",
+    "sha256": "249e4595c6d0c88943b2acdad0cbc1cbc801505048b72688f0e51579e75a6ca1",
+    "en": "I'll try."
+  },
+  {
+    "id": "voice.074",
+    "sha256": "3dc320038a7d3174eb99b847beb0661cb53456b1f5da41482871efdd547757cc",
+    "en": "Sirius... I'm counting on you."
+  },
+  {
+    "id": "voice.075",
+    "sha256": "bc13abb40acff24fe24b824ce029ada429a5d849a9e668bebe9c940eb62c5a40",
+    "en": "Silvia... I'm counting on you."
+  },
+  {
+    "id": "voice.076",
+    "sha256": "bfb4849588f6f4edfe57b6859bf7e3719fe39cbc29b9dd4720629851316c4905",
+    "en": "Do your best for both of us."
+  },
+  {
+    "id": "voice.077",
+    "sha256": "60ba19b0c4f0ada7230f4f06ddbbe80d43108d5e8cb2514d53bdaeba9b5a6ae5",
+    "en": "Sirius... Please be careful..."
+  },
+  {
+    "id": "voice.078",
+    "sha256": "eef19a5693c2f26cc5696d8d3fb92fdaab8d946f894ddf0b704c4e05e391d233",
+    "en": "Silvia... Please be careful..."
+  },
+  {
+    "id": "voice.079",
+    "sha256": "4246f77b48ee23794e442039d94bd6298b345ed7d431cc3e24c87c04c083f1f8",
+    "en": "Tsugumi... Be careful."
+  },
+  {
+    "id": "voice.080",
+    "sha256": "3cb1571f939db56ae40adeee2c0a1d4882f50ec84a7ffc3c15b30aeb51935d49",
+    "en": "I'll do everything I can."
+  },
+  {
+    "id": "voice.081",
+    "sha256": "0a3c8cead9d85d72795040e4483b5ce946a8f1d9771799460f3a8002a485b084",
+    "en": "Let's go, everyone."
+  },
+  {
+    "id": "voice.082",
+    "sha256": "3a5bd7edbda33828e8d90c545a4d3841d842efc2d00bd7a7234638e97ab424fc",
+    "en": "Good luck..."
+  },
+  {
+    "id": "voice.083",
+    "sha256": "6ab995ee98bb6d06bcd03cfc8c3de0e2c14f102eb6d151d31225c04ee62d3213",
+    "en": "Do your best. I believe in you."
+  },
+  {
+    "id": "voice.084",
+    "sha256": "da34658da2a6aea9aa2550c8f5a3cbbcbc4ba4b1fd9feead39c76e9b980726d1",
+    "en": "It's all right. I can go..."
+  },
+  {
+    "id": "voice.085",
+    "sha256": "3f3c221fd2ca18bd48a934eb43283ffc05445754b51abc675561a4f5b4f70f2a",
+    "en": "I can see it. A vision..."
+  },
+  {
+    "id": "voice.086",
+    "sha256": "b159b1e0cb4797864b7f608deb7f7b64808ac490a775dbde8b92757ba7ed81f8",
+    "en": "I'm counting on you, Apollo."
+  },
+  {
+    "id": "voice.087",
+    "sha256": "18e698857e708c35a134d1cff0588da1acc4a8d403e0748ce5e55cdec9d54d87",
+    "en": "See you when you get back..."
+  },
+  {
+    "id": "voice.088",
+    "sha256": "b0a0708666498faf1b42d6ad11e63194b86522cedcffd65965aa11e6da7208cb",
+    "en": "This isn't for me."
+  },
+  {
+    "id": "voice.089",
+    "sha256": "bea3965175299c7892df877585547f2af8705f4a58cd3680651a674c8fc79aee",
+    "en": "Yes, I should be the one to go."
+  },
+  {
+    "id": "voice.090",
+    "sha256": "022ab12cdf60e11f5d48d7cb37b124ddedf970def587718816471ef162464138",
+    "en": "Don't worry. Leave it to me."
+  },
+  {
+    "id": "voice.091",
+    "sha256": "379e0f10d20284cd11a1a4b231c9b17a04207694811b8c7b6c602d5daec1051e",
+    "en": "It seems it isn't my turn."
+  },
+  {
+    "id": "voice.092",
+    "sha256": "bfa295d97609718bc7aaa0c351c9a03c6636967ab445f74a1416b81c3b13c2e6",
+    "en": "My vision tells me, \"Don't go.\""
+  },
+  {
+    "id": "voice.093",
+    "sha256": "9b3123852b9d45b4f5121b5f1f36ea6e9a9c563b9e22853ea187edd561d7e3d6",
+    "en": "Let's go..."
+  },
+  {
+    "id": "voice.094",
+    "sha256": "37fb679c31cc5a60e58700772fb9b5f99f7a6de06a7d26b108db70c58812185d",
+    "en": "I see a faint glimmer of hope..."
+  },
+  {
+    "id": "voice.095",
+    "sha256": "c641e0996537d8538e4c749cb2a27b18b88780355d0f611da3ea618c7dd74aed",
+    "en": "Something's bothering me... The\nvision is hazy."
+  },
+  {
+    "id": "voice.096",
+    "sha256": "08a579102591316328bfdb19c1088a5045356ab2811174bcc50a4821108bbc22",
+    "en": "This isn't my place."
+  },
+  {
+    "id": "voice.097",
+    "sha256": "e0f8bd60e2e4c498a0fd359a201380342ab21fb0f0b41da9d00d39e1025e1434",
+    "en": "Y-Yes! I'll do my best!"
+  },
+  {
+    "id": "voice.098",
+    "sha256": "d06c0afd1bacdf3cc0c6c5550e709dc1d9ac8f6df1d88d23e2ba0e5545e0ba1e",
+    "en": "I can do this. I can do this..."
+  },
+  {
+    "id": "voice.099",
+    "sha256": "ec1c3bd068b762574a80e2d15d03ce57ca413663b25389a95879f46e3d0a050e",
+    "en": "Reika, I'm counting on you!"
+  },
+  {
+    "id": "voice.100",
+    "sha256": "db260faba2bfa07d1251a38ca39c0f15f66b994c5f20f53b48cbe846178b2170",
+    "en": "Let's do our best, Jun!"
+  },
+  {
+    "id": "voice.101",
+    "sha256": "7b7c9bc9042ba8b92ae64c6a7945ca1656d4f50a8a35b8e61b7bb8e57cacf4fb",
+    "en": "...You're right. I still have a\nlot to learn..."
+  },
+  {
+    "id": "voice.102",
+    "sha256": "98d22d9b3eda782812cfc4d986f71a736adec1595e520e327914e577f3bd817e",
+    "en": "...Reika, be careful!"
+  },
+  {
+    "id": "voice.103",
+    "sha256": "e39f5df0990d7ddf8a48f8e494ae0f67fdf31ce5504c0b122eb57b6d7ad996e2",
+    "en": "...Jun, be careful!"
+  },
+  {
+    "id": "voice.104",
+    "sha256": "12090d13eb7cae96ad01c31260b20668e6b2dad05882e1c498386f141b90007c",
+    "en": "I think we might just pull this\noff!"
+  },
+  {
+    "id": "voice.105",
+    "sha256": "a85260ea416eb175b7ff02784921dd0ddafc280601a42797e5d85daaa9ae54d7",
+    "en": "It's okay. I'm sure I can do\nthis..."
+  },
+  {
+    "id": "voice.106",
+    "sha256": "81be03dec8c8185a9ad1fc3c04ffee79407de3b29b2234f187cfa035c621b3a2",
+    "en": "I'm so happy! I get to go with\nReika!"
+  },
+  {
+    "id": "voice.107",
+    "sha256": "3115be47e17e1c207fd7b8e5d1821d8b0ee427debe3e6c500dac43989e194969",
+    "en": "Jun, let's give it our best\ntogether!"
+  },
+  {
+    "id": "voice.108",
+    "sha256": "a648f22ba7d437967428dd3da34c90e5e1eaea0a915a622eaaac35f947eebb30",
+    "en": "It's frustrating... I was\nfinally feeling confident..."
+  },
+  {
+    "id": "voice.109",
+    "sha256": "749a69fcf35e46695f73d65daa1db2ded34627c25ada24fc1e22a3b57c281bfb",
+    "en": "Good luck, Reika!"
+  },
+  {
+    "id": "voice.110",
+    "sha256": "990bdc2eee969d8075b24e7239d5aa3356ffe884e54a52066857558fd61c1268",
+    "en": "Lucky you, Jun. I wanted to\npilot too..."
+  },
+  {
+    "id": "voice.111",
+    "sha256": "43a293d63ffbcadf9103d63087e9a7ccb8123169570290ae4db1f84ff158b33f",
+    "en": "Let's hurry and help Pierre!"
+  },
+  {
+    "id": "voice.112",
+    "sha256": "f5571e81f3359da5b7e36c11c8d5d3b28ab1f87904e27ad9a7ffe21495227c96",
+    "en": "Do you think we can win...?"
+  },
+  {
+    "id": "voice.113",
+    "sha256": "9a82c2d752284829d13bcaf11418dde160ed5ae0a38a4fc8bcf55f4dd012f1d3",
+    "en": "I think... we can do it."
+  },
+  {
+    "id": "voice.114",
+    "sha256": "30061d678aac781c2dc7d610c144254db03d8433d0fd4cf3b4f21254d58dacd9",
+    "en": "The others can handle this\nbetter than I can."
+  },
+  {
+    "id": "voice.115",
+    "sha256": "7cb1ac6cfd3b94775ecfdaa280db9eab2b4b9ff6d0b81e3207721ba705ec2807",
+    "en": "I'll be here waiting for you all\nto come back."
+  },
+  {
+    "id": "voice.116",
+    "sha256": "58b44367a4c451b7d080dc02759d5303383b3a852c12c30370941530fadebadf",
+    "en": "I'll do my best!"
+  },
+  {
+    "id": "voice.117",
+    "sha256": "b1926644e7fa2da9ba4eab08fc532e3734e6e611a5b2c5d6054949f9a9c41cca",
+    "en": "Yes, I'm coming!"
+  },
+  {
+    "id": "voice.118",
+    "sha256": "04b1bff8853dd67a5f51633b49df33331d3303ab4215c5bf7b87afb1f29e3b51",
+    "en": "Let's do our best, Tsugumi!"
+  },
+  {
+    "id": "voice.119",
+    "sha256": "b60e119feab518f13e7f1e974d4693e2ed96f4c977772fe34ff42417e94fcc17",
+    "en": "...I guess I'm still not ready\nfor this..."
+  },
+  {
+    "id": "voice.120",
+    "sha256": "a16025f09bbe5859cb6afaf1b794a69339c227f92243ebb29363a368fd9cda04",
+    "en": "...Tsugumi, be careful."
+  },
+  {
+    "id": "voice.121",
+    "sha256": "3ba6e804110fd621e1a8ccfa5d0e15117f4e2c097df6668a266be16900f2591c",
+    "en": "Leave it to me!"
+  },
+  {
+    "id": "voice.122",
+    "sha256": "0ce370857c18dbd92d3f7d5f8ccc3307c025af95930717a0894dcce8047c134e",
+    "en": "We can win this fight!"
+  },
+  {
+    "id": "voice.123",
+    "sha256": "44657563a03e599ed621bb1cf78cb2fedf12c380c436ffb330933392a082f11d",
+    "en": "Yes! I'm going with Tsugumi!"
+  },
+  {
+    "id": "voice.124",
+    "sha256": "7d985c99b1b3a22a5206744b4047d86971cfb75bee0ce2368efc1c9cbbb20192",
+    "en": "Rena, I'm counting on you!"
+  },
+  {
+    "id": "voice.125",
+    "sha256": "8aa4b95540682bbe48704db0b5d5b80487f819e32f40d3ee66b33ac40e681f59",
+    "en": "Oh, that's too bad..."
+  },
+  {
+    "id": "voice.126",
+    "sha256": "9f981afc85816628f0537f76ea8e9ce987e6a3744d2b19b0e653dbbb80705bcc",
+    "en": "Lucky you, Tsugumi..."
+  },
+  {
+    "id": "voice.127",
+    "sha256": "a27da0338674b6d56c0539ad0eca6df0467214ce2ca51b3a6f591651de34dc89",
+    "en": "Let's hurry!"
+  },
+  {
+    "id": "voice.128",
+    "sha256": "433513b419606a937ed1c9489d909f7e3271c3f42153cd08fd4ecb4ecd15aea3",
+    "en": "You can't calculate who'll win\nor lose, can you...?"
+  },
+  {
+    "id": "voice.129",
+    "sha256": "a00dadcfa4daafd21facd8d72e8517cae3e4e6ed7b354d935890e3cd959d21df",
+    "en": "We do... have a chance of\nwinning."
+  },
+  {
+    "id": "voice.130",
+    "sha256": "427e11b28a4a91cf44147218d40efbfc2a0bf6cb6f5e783a56eb003990293f4d",
+    "en": "They'll be fine... even without\nme."
+  },
+  {
+    "id": "voice.131",
+    "sha256": "bae8dc1c72799f075b28992c786a6376b63fb48ab6bc044c279180d48b3c5715",
+    "en": "I'll be waiting. I know you'll\nwin."
+  },
+  {
+    "id": "card.000",
+    "sha256": "5d76b7ef2bd1e3b4e1b527939026a9a2024b2fbdd49f2605401c25960e657ac9",
+    "en": "All Missions Clear"
+  },
+  {
+    "id": "card.001",
+    "sha256": "0369ab3204f1951f9c34f86e8d5577ec9da2321dedf95dad618cd5d06f47b904",
+    "en": "No DUALSHOCK 2 controller is connected\nto controller port 1.\n\nReconnect the DUALSHOCK 2 controller\nto controller port 1, then press ○."
+  },
+  {
+    "id": "card.002",
+    "sha256": "9ada935b14a8887c5a1e8e4d619b1922477deb44f42980ac2a5ca855ff03e151",
+    "en": "Checking the PS2 memory card\nin slot 1.\n\nAccessing the PS2 memory card.\nTurning off or resetting the PS2,\nor inserting or removing the card\nor controller may corrupt your data."
+  },
+  {
+    "id": "card.003",
+    "sha256": "a45a773d6e5957618f1996cff49fb03880336aa3892a88730d0cfd130c53e520",
+    "en": "Formatting the PS2 memory card\nin slot 1.\n\nAccessing the PS2 memory card.\nTurning off or resetting the PS2,\nor inserting or removing the card\nor controller may corrupt your data."
+  },
+  {
+    "id": "card.004",
+    "sha256": "5f239714f79746d5d129c2ea25d9d646ba1c67ed9aa7c16b741167d1958eed55",
+    "en": "Saving...\n\nAccessing the PS2 memory card.\nTurning off or resetting the PS2,\nor inserting or removing the card\nor controller may corrupt your data."
+  },
+  {
+    "id": "card.005",
+    "sha256": "965e3af8765fb46c4c73b5608fd22cedde499213606d9b86cb8f07cdf3ab02b4",
+    "en": "Save data already exists on the\nPS2 memory card in slot 1.\n\n\n\n\n\n\nOverwrite it?\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.006",
+    "sha256": "91bba7bf38fa0c67611642e08a2885cee602922b9fba462904a7bc9ee1877ab1",
+    "en": "The PS2 memory card in slot 1\ncontains corrupted Aquarion save data.\n\nOverwrite it?\n\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.007",
+    "sha256": "68b2b93fc5eaf3f9ce2530719de67e61e54c3439e1ef6172dc1387d6c46b627f",
+    "en": "Save to the PS2 memory card\nin slot 1?\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.008",
+    "sha256": "7fdae0f9bff8deb7161ea697ede7e321e4cb04587e65675ed7020c4bd2fba9b9",
+    "en": "Load from the PS2 memory card\nin slot 1?\n\n\n\n\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.009",
+    "sha256": "0192517c082adad28b63a7031f5d29d4c90102cf5cfb5f20e8be0c1704c02171",
+    "en": "Canceled."
+  },
+  {
+    "id": "card.010",
+    "sha256": "9a25a8fa178318acfb06d4194f1544071c4a9c2b12d5af12944e938b063f414d",
+    "en": "Formatting canceled."
+  },
+  {
+    "id": "card.011",
+    "sha256": "fbeb83bcdae5776e6b47104cd049fd8ebb596d756786a0ee7998f9e608aac37c",
+    "en": "The PS2 memory card was removed\nfrom slot 1."
+  },
+  {
+    "id": "card.012",
+    "sha256": "e2f6256bb6e525ab352ca3d56a4241e07e3756252eea778bc43f75f37210ad5d",
+    "en": "The PS2 memory card in slot 1\nisn't formatted.\nFormat it now?\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.013",
+    "sha256": "f280f16872723e43ac50e2503e0bdad957437aae0d9b36fe58a2827551afef7d",
+    "en": "There's not enough space on the\nPS2 memory card in slot 1.\n\nAquarion needs at least 74 KB free\nto save."
+  },
+  {
+    "id": "card.014",
+    "sha256": "75d0fa565bf2a0651b6a37b548ad2228a9dd12942b8ef52fec029a1e00e8b797",
+    "en": "Can't save Aquarion. The PS2 memory\ncard in slot 1 has less than 74 KB free."
+  },
+  {
+    "id": "card.015",
+    "sha256": "afb05b3216282f27bc22803a155504c78f9bf0984201f9c3a064f830041e094b",
+    "en": "Load failed.\n\nThe Aquarion save data on the PS2\nmemory card in slot 1 may be corrupted."
+  },
+  {
+    "id": "card.016",
+    "sha256": "5ec8f7b773f05c000ecf92eaf36ad7fb4f3818bd2aa878ada39f0b5bda28c5d7",
+    "en": "There's no Aquarion clear data\non the PS2 memory card in slot 1.\n\nYou need clear data to use\nMission Select."
+  },
+  {
+    "id": "card.017",
+    "sha256": "b02baa29f2a2db4a815cb38a6c370b4ead49c0a334b91ad43451f419b08e1700",
+    "en": "Continue without saving?\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.018",
+    "sha256": "59ad2e6985623f1644a447018d328033cf2260bace05a98f1f5542d9db20bcaf",
+    "en": "The PS2 memory card in slot 1\nisn't inserted correctly.\n\n\nAquarion needs at least 74 KB free\nto save.\nStart without saving?\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.019",
+    "sha256": "e22d8a8e1dae85c64ed2ff75d0b853c5a0d4024f409d15eee5c87a97e3ca8f3f",
+    "en": "There's not enough space on the\nPS2 memory card in slot 1.\n\n\nAquarion needs at least 74 KB free\nto save.\nStart without saving?\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.020",
+    "sha256": "46be38c1aaf0e450382cd9ae163c5a8d4bad2ebf6ba2a207e9518da639f8bfec",
+    "en": "Save data already exists on the\nPS2 memory card in slot 1.\n\n\n\n\n\nOverwrite it?\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.021",
+    "sha256": "eb0dab7d646844cccd4d8be0c62221156ade489b547b857db333cf11e43304da",
+    "en": "Load from the PS2 memory card\nin slot 1?\n\n\n\n\n\nＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "card.022",
+    "sha256": "1d4be85fe69616889c33160085eec9944beba11dd370e60cc6d85a5931e33eb3",
+    "en": "Slot 1-A:\n"
+  },
+  {
+    "id": "card.023",
+    "sha256": "70715118da1a36e7d7f27b3f2806236c6512a9abaaa6ad5efa0df8bb04b25847",
+    "en": "Slot 1:\n"
+  },
+  {
+    "id": "card.024",
+    "sha256": "a59241ccb56be75cd8a279270c646e0a312ff282b50c3440d24a9ec4b6c278fe",
+    "en": "Slot 1-A:\n"
+  },
+  {
+    "id": "card.025",
+    "sha256": "a8f05ad96694ff8bdc31dd89da3d10958057c41a71bde04f1687bc89abd5849b",
+    "en": "Slot 1:\n"
+  },
+  {
+    "id": "card.026",
+    "sha256": "79501daafd0b2341b259372da46efe9c6e47597fa7891b4974bb2e727b2fa955",
+    "en": "Couldn't read the PS2 memory card."
+  },
+  {
+    "id": "card.027",
+    "sha256": "456cc3e47dbd95f2a8ef47a97c2e100921ba98dd1810c19524ea7ce4e395c1db",
+    "en": "The PS2 memory card isn't\ninserted correctly."
+  },
+  {
+    "id": "card.028",
+    "sha256": "56b74e900297101736b901542f0dad0264fb1e4f6fb723a8d71802d039817856",
+    "en": "The PS2 memory card isn't formatted."
+  },
+  {
+    "id": "card.029",
+    "sha256": "58a2c34ccff6ecaef18917fc2b1f55b0670dbf1094979c68d0857088538e2fa5",
+    "en": "No Aquarion save data found\non the PS2 memory card."
+  },
+  {
+    "id": "card.030",
+    "sha256": "164886f5dc5f5f53a57e074084363bfdb0f7e746808692e154d6d4d598a62158",
+    "en": "Can't open the file."
+  },
+  {
+    "id": "card.031",
+    "sha256": "9cb9de98286791fddf70f4289b98438dd23cedc2ba42f87ce854b82a1270d20c",
+    "en": "The Aquarion save data on the PS2\nmemory card may be corrupted."
+  },
+  {
+    "id": "card.032",
+    "sha256": "1682cf371ea59647de11c6d87191283282731007f5f687bd3a056de35c539c44",
+    "en": "There's not enough space on the\nPS2 memory card.\n\nAquarion needs at least 74 KB free\nto save."
+  },
+  {
+    "id": "card.033",
+    "sha256": "f2dd163af155920cf9859a118e13ac0de406577458e4282ff555eb6e6c5ae29d",
+    "en": "Couldn't save to the PS2 memory card."
+  },
+  {
+    "id": "card.034",
+    "sha256": "0192517c082adad28b63a7031f5d29d4c90102cf5cfb5f20e8be0c1704c02171",
+    "en": "Canceled."
+  },
+  {
+    "id": "card.035",
+    "sha256": "69fc5f54138d149d20b30d5ca740edf089e99132d32783d5c4453b8456d6964c",
+    "en": "Couldn't format the PS2 memory card."
+  },
+  {
+    "id": "stage.000",
+    "sha256": "a9c1ec2a1bbecbfb96863ce6c3d9e91427a456d1683333f1658e10f778257004",
+    "en": "Apollo Awakens"
+  },
+  {
+    "id": "stage.001",
+    "sha256": "7f0010e6cb2cca30d221f45ae550afa57cb86e11284d1897af165a7f842af431",
+    "en": "Burning Sands"
+  },
+  {
+    "id": "stage.002",
+    "sha256": "615a85cc67af3e74e35b524c07080f57a503a33af36a9aa83c709e574535597f",
+    "en": "The Front Line"
+  },
+  {
+    "id": "stage.003",
+    "sha256": "921e95ccc98573af167dee70860e5557fe7f07139952db8a6adfbb654ea5cd4d",
+    "en": "No Compromise"
+  },
+  {
+    "id": "stage.004",
+    "sha256": "34ea81aa312f88b10496f94530c351089987041d3474287a1fa069acf9a61873",
+    "en": "Unseen Power"
+  },
+  {
+    "id": "stage.005",
+    "sha256": "1987e314ba4c6e7b3c335ce51d6d1740afb5576aefec5201e4cab89be65934c1",
+    "en": "Trial Undersea"
+  },
+  {
+    "id": "stage.006",
+    "sha256": "5b25000cd8ef0067bb7a7e0ef4d75467f60690f1170964b98179ac2574eb5df6",
+    "en": "Two Rivals"
+  },
+  {
+    "id": "stage.007",
+    "sha256": "d6ae16b5b760da55a1156e5d940b93c7dbe5385c6d7136f7b5c02b0edbb8cc6d",
+    "en": "Frozen Field"
+  },
+  {
+    "id": "stage.008",
+    "sha256": "154c0ab983fc126b85ba33d44be6b289fe5da7cc5f88a305482e5edd83884f1c",
+    "en": "Shaking Earth"
+  },
+  {
+    "id": "stage.009",
+    "sha256": "46be5a2df0b7fb4b3bb974c8d243207948de4d86308080ef63d055dabaf01e41",
+    "en": "Sky Fortress"
+  },
+  {
+    "id": "stage.010",
+    "sha256": "396f5ba1105a1c177714e7739f759275db287fdee4bb7eab87e8a1e8a1bebb5b",
+    "en": "Desert Chase"
+  },
+  {
+    "id": "stage.011",
+    "sha256": "1d8555cfb5572fc1b1c5a45d87ea12bd300d5fd622ecb9bc459aba95042479c5",
+    "en": "Lone Striker"
+  },
+  {
+    "id": "stage.012",
+    "sha256": "10140443769cfa9ea9725109f6a02975939f0ea434fd920c7009f5741e912740",
+    "en": "Deep Sea Strike"
+  },
+  {
+    "id": "stage.013",
+    "sha256": "471baeeaf0d9e79d424183a2c48b69bfed4f387fe2cfc1dff892094c5dc82331",
+    "en": "Forbidden Power"
+  },
+  {
+    "id": "stage.014",
+    "sha256": "170249ab720089f7f541345b62d4319d90950c2fd4d683af8f3f8594e295823b",
+    "en": "In Purgatory"
+  },
+  {
+    "id": "stage.015",
+    "sha256": "c69252b516c6df88cf0735f974bef9c0b4d1afa8079a012610fcc843d3d9f374",
+    "en": "Last Lifeline"
+  },
+  {
+    "id": "stage.016",
+    "sha256": "7ff49a9c55aad9f6275950ea65175d32b0817db87901b5106362786dcfe2e0f5",
+    "en": "In the Dark"
+  },
+  {
+    "id": "stage.017",
+    "sha256": "295b099d77e6173c025c3b866068ede6a6687079b7c2b12b1b64104c8aeb51b0",
+    "en": "Beast Grave"
+  },
+  {
+    "id": "stage.018",
+    "sha256": "b674049a96ba908e427c2dbf423e99691644d9b316f4f32c053776c5c5d96ce7",
+    "en": "Sky Duel"
+  },
+  {
+    "id": "stage.019",
+    "sha256": "f6e1f83cadc7a03935a06c168843e857f6856fb1045b3237ea457f70349eb686",
+    "en": "Beyond the Gale"
+  },
+  {
+    "id": "stage.020",
+    "sha256": "7042ce9a276af2e71c6ff81725b3d0ef7d718702aa824d403296457545c35ee8",
+    "en": "Dark Omen"
+  },
+  {
+    "id": "stage.021",
+    "sha256": "d293fffefb84bb5127622085b1a48a940e1764650681a5630cbeed0abf46da08",
+    "en": "Secret Wish"
+  },
+  {
+    "id": "stage.022",
+    "sha256": "003bca39ba63a9cc6c1abf7a18ef5e0821011802d7e2c5f06c7772c5b221624c",
+    "en": "Distant Dawn"
+  },
+  {
+    "id": "stage.023",
+    "sha256": "c1c4ee31b4babe4af9e6a54ffff8fb3acaf7ae49652efae90c105e628a893992",
+    "en": "Triple Merge"
+  },
+  {
+    "id": "stage.024",
+    "sha256": "7525612d3826cdd8f32b72364b0d7caafbdcad683120e0cc7a6f03a4af9a6ca4",
+    "en": "All Clear"
+  },
+  {
+    "id": "menu.000",
+    "sha256": "9b8b9f350e10792c76b9f764fe522c27525873645c491761a4ddac7aca7aa5f8",
+    "en": "\nTime for training!\nChoose a mission to replay.\nPick one you've already cleared.\nYou all have room to grow.\nKeep training every day."
+  },
+  {
+    "id": "menu.002",
+    "sha256": "bb64d5da2ca01ceeeb8f090e7d55109c5b3785eda87785bff15585152947a1c3",
+    "en": " training?\n　　　　　　　　　　　　　　　　ＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "menu.004",
+    "sha256": "1a88c3363ae6693f6f5a7d89412a46ca69faf043f02714cb1e2c109222d25a46",
+    "en": "Abandon mission?\n　　ＹＥＳ　　　ＮＯ"
+  },
+  {
+    "id": "menu.006",
+    "sha256": "bd199b19f3e4496c3622daac88aa962b0401bb164c605ebcb45890c1fe629e02",
+    "en": "Launch with this team?\n\n      Confirm        Reselect"
+  },
+  {
+    "id": "menu.007",
+    "sha256": "f66ce81b140dacdfc769f228303d81fd0735211ac8641e5b578363fc13159b4a",
+    "en": "Start the mission?\n\n      Launch!           Wait"
+  },
+  {
+    "id": "menu.008",
+    "sha256": "c5ea50b01c0d9a37bc1d303f5fa354794db216f284add8079285d95d20400c94",
+    "en": "Go, Aquarion!"
+  },
+  {
+    "id": "menu.010",
+    "sha256": "5e6aa058c0e35514d7d3c0c78bd125223211ae976807ce0b06e3f465a139bc8f",
+    "en": "    Mission Info"
+  },
+  {
+    "id": "menu.011",
+    "sha256": "13bd2a612706d1e4a49e89304ec91f3cc8d53d7fcce055a4ae2c2aaa93c972a7",
+    "en": "    Move"
+  },
+  {
+    "id": "menu.012",
+    "sha256": "0e81765317bacf89a1b0370ace835cfef45e4236bb7307e6e2e3d814f8b2aad6",
+    "en": "    Jump"
+  },
+  {
+    "id": "menu.013",
+    "sha256": "1e48695be89921474912b52a9a76ada19cb86cc97557db50dc7b79fe7aced018",
+    "en": "        Boost"
+  },
+  {
+    "id": "menu.014",
+    "sha256": "72d0ac03d3099e5cdc25cd4e9c22443fa7497973217c9f48368c5cc51bfb7115",
+    "en": "    Shift Left"
+  },
+  {
+    "id": "menu.015",
+    "sha256": "086bba17c01854b7d9536e7e0082e34939b24c8b7b73de242e1299c6bfb3fad0",
+    "en": "    Shift Right"
+  },
+  {
+    "id": "menu.016",
+    "sha256": "c286009688d728576edd5c57a50d2f9cde1b196c70fc112a7f67ff6dac009c17",
+    "en": "        Split"
+  },
+  {
+    "id": "menu.017",
+    "sha256": "c542fabfedb26912f7494acf7d91f146cc8259b07449f30b5ad66806dc267415",
+    "en": "    Attack"
+  },
+  {
+    "id": "menu.018",
+    "sha256": "e3d36e6424f2853f6f1150c5490acf125d86d2b7573b547527c45e7ef89e0742",
+    "en": "    Special"
+  },
+  {
+    "id": "menu.019",
+    "sha256": "c48543a721d665ab30fb48545fdda3fa99ce90a5c9ac866624c7ecce03f6cfa6",
+    "en": "    Auto Lock ON/OFF"
+  },
+  {
+    "id": "menu.020",
+    "sha256": "f88d569525399314af72044a6102dcf7ed0de42b378556f6b6dad33dbb6d2467",
+    "en": "    Super Move"
+  },
+  {
+    "id": "menu.022",
+    "sha256": "b89fa156c27993d38073a7e5b43c135d524997eaa5db8a57d9d6fb65db42ea62",
+    "en": "Clear"
+  },
+  {
+    "id": "menu.023",
+    "sha256": "9d00325f36fed38d61b3833af8b1ec0b8f7e756756af178833d699c2e36c9c8f",
+    "en": "Fail"
+  },
+  {
+    "id": "menu.024",
+    "sha256": "2cfe1768eb1611f9afafe1e9ac8781252a26a7d2f096f92428ed2b5b6deae8a6",
+    "en": " K"
+  },
+  {
+    "id": "menu.026",
+    "sha256": "3a28b485954299984027bc8a01e0de693431dc5e375257bee7d7872a631b456f",
+    "en": "Attack   SuperMove\nSpecial  Boost\nJump     Shift R\nLock On  Shift L\n"
+  },
+  {
+    "id": "menu.028",
+    "sha256": "8baefce5952d60ec5564c27cb2fcf84a3247e47f26f762fcb7778ca892d8db06",
+    "en": "Quit and return to the title screen?\n\n　　　　　　　　　　　　　　　　ＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "menu.029",
+    "sha256": "038c4fa2a96bc9f9058bd6ea21d79923e1ca316de25e479c7abf78bd76152a2b",
+    "en": "Quit and return to Mission Select?\n\n　　　　　　　　　　　　　　　　ＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "menu.030",
+    "sha256": "d086e2064b64633c817d316eb86dd8af120b841142ee53362ed731a4dca104d2",
+    "en": " - "
+  },
+  {
+    "id": "menu.031",
+    "sha256": "d854ab1e66f11a8e45baa865d61fe43e5bff203da0d26f6e5c458bc5b6d196fb",
+    "en": "Leave the results screen?\n\n　　　　　　　　　　　　　　　　ＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "menu.032",
+    "sha256": "2ef7176192e542e9c1233ccde156fd0eb9c4af92fe3c54e5a3415f5b0cd8c8eb",
+    "en": " LP. Apply?\n\n　　　　　　　　　　　　　　　　ＹＥＳ　　ＮＯ"
+  },
+  {
+    "id": "menu.033",
+    "sha256": "fed1946e80459f8d5836d9f666830ee68dda88424af77a29762b549c2980e821",
+    "en": " LP spent.\nLV"
+  },
+  {
+    "id": "menu.034",
+    "sha256": "8f2fdfe4cf48c522b5909819c8e553123435428ca6c65fb5d33e92bce6f913f0",
+    "en": " reached!"
+  },
+  {
+    "id": "menu.036",
+    "sha256": "cc1a026ce268e1c2c5a44e11497e1d1c9cb6210f3bd4858766ab4ff406646972",
+    "en": "LP Needed"
+  },
+  {
+    "id": "menu.038",
+    "sha256": "30bcb5d8ef7d18833f7ceee229d8c063d2a77030330224460b924815d01829ad",
+    "en": "All Missions Clear\nMission "
+  },
+  {
+    "id": "menu.039",
+    "sha256": "565da045cc4ad578ad47a37d8125fafa8d2a2af8c057d02020eef361959a31c9",
+    "en": "Mission "
+  },
+  {
+    "id": "menu.042",
+    "sha256": "73de1806781f6aa813632fdf0058aa21aa310ebd3b889c8c9a7d5434aed3c86a",
+    "en": "\nPlay Time "
+  },
+  {
+    "id": "menu.043",
+    "sha256": "5d76b7ef2bd1e3b4e1b527939026a9a2024b2fbdd49f2605401c25960e657ac9",
+    "en": "All Missions Clear"
+  },
+  {
+    "id": "card.036",
+    "sha256": "57b5a638af7920f7a7b2c2d502f8f636eba7f20df0898f14eccb9055de2bd496",
+    "en": "\nSave complete."
+  },
+  {
+    "id": "card.037",
+    "sha256": "60f951ae4771bb50a7ddb3de695bdf237a7708f8522a2e0560f4a02a45cead1a",
+    "en": "\nLoad complete."
+  }
+]

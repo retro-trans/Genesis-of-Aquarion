@@ -1,0 +1,135 @@
+{
+  "reference": "https://en.wikipedia.org/wiki/List_of_Genesis_of_Aquarion_characters",
+  "game": "SLPS-25519, profile and voice tables. Use the game's short names. Translate honorifics by relationship. Use given names in casual dialogue.",
+  "characters": [
+    {
+      "jp": "アポロ",
+      "en": "Apollo",
+      "gender": "M",
+      "context": "Element, street kid. Defiant and direct."
+    },
+    {
+      "jp": "シルヴィア",
+      "en": "Silvia",
+      "gender": "F",
+      "context": "Element, former princess. Proud, impulsive, protective of Sirius."
+    },
+    {
+      "jp": "シリウス",
+      "en": "Sirius",
+      "gender": "M",
+      "context": "Element, former prince. Formal, proud, focused on beauty."
+    },
+    {
+      "jp": "麗花",
+      "en": "Reika",
+      "gender": "F",
+      "context": "Element, psychometrist. Reserved, blames herself for bad luck."
+    },
+    {
+      "jp": "ピエール",
+      "en": "Pierre",
+      "gender": "M",
+      "context": "Element, former pro soccer player. Flirtatious, playful, competitive."
+    },
+    {
+      "jp": "リーナ",
+      "en": "Rena",
+      "gender": "F",
+      "context": "DEAVA seer. Quiet, teasing, enigmatic."
+    },
+    {
+      "jp": "つぐみ",
+      "en": "Tsugumi",
+      "gender": "F",
+      "context": "Element, mechanic. Shy, cheerful, admires Reika."
+    },
+    {
+      "jp": "ジュン",
+      "en": "Jun",
+      "gender": "M",
+      "context": "Element, hacker. Earnest, technical, fond of trivia."
+    },
+    {
+      "jp": "不動",
+      "en": "Fudo",
+      "gender": "M",
+      "context": "Commander Gen Fudo. Speaks in parables."
+    },
+    {
+      "jp": "ジェローム",
+      "en": "Jerome",
+      "gender": "M",
+      "context": "Deputy commander. Precise and impatient."
+    },
+    {
+      "jp": "ソフィア",
+      "en": "Sophia",
+      "gender": "F",
+      "context": "Instructor and medical specialist. Reassuring, serious on duty."
+    },
+    {
+      "jp": "クロエ",
+      "en": "Chloe",
+      "gender": "F",
+      "context": "Operator. Brief, direct reports."
+    },
+    {
+      "jp": "クルト",
+      "en": "Kurt",
+      "gender": "M",
+      "context": "Operator. Brief, direct reports."
+    }
+  ],
+  "terms": {
+    "ディーバ": "DEAVA",
+    "創聖のアクエリオン": "Genesis of Aquarion",
+    "アクエリオン": "Aquarion",
+    "エレメント": "Element",
+    "エレメントスクール": "Element School",
+    "アリシア": "Alisia",
+    "アトランディア": "Atlandia",
+    "アポロニアス": "Apollonius",
+    "セリアン": "Celiane",
+    "太陽の翼": "Wing of the Sun",
+    "堕天翅族": "Fallen Angels",
+    "神話獣": "Mythic Beasts",
+    "収穫獣": "Harvest Beasts",
+    "ケルビム兵": "Cherubim Soldiers",
+    "大異変": "Great Catastrophe",
+    "プラーナ": "prana",
+    "合体": "merge",
+    "ヘッド": "lead pilot",
+    "オートロックオン": "Auto Lock",
+    "超必殺技": "Super Move",
+    "一時分離": "Split",
+    "ブースト移動": "Boost",
+    "無限パンチ": "Mugen Punch",
+    "ボケ姫": "Princess Dumbass",
+    "副司令": "Deputy Commander",
+    "バロン": "Baron",
+    "プカラ": "Pucara",
+    "パワーストーン": "Power Stone",
+    "パワークリスタル": "Power Crystal",
+    "強攻型アクエリオン": "Assault Aquarion",
+    "ラーフ": "Rahu",
+    "アリアドネ": "Ariadne",
+    "イタクァ": "Ithaqua",
+    "ヴーニス": "Vunis",
+    "ヤーダス": "Yadas",
+    "ムグンディ": "Mugundi",
+    "ヴリトラ": "Vritra",
+    "バロール": "Balor",
+    "アクーパーラ": "Akupara",
+    "イグ": "Yig",
+    "ボクルグ": "Bokrug",
+    "ヴァラーハ": "Varaha",
+    "ラフトンティス": "Laftontis",
+    "ヴァルナ": "Varuna",
+    "ダオロス": "Daoloth",
+    "高次元量子爆弾": "Quantum Bomb",
+    "コンテナ": "Container",
+    "輸送機": "Transport",
+    "創聖紀": "Genesis Era"
+  }
+}
