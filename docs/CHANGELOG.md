@@ -84,3 +84,7 @@
 - Restored narrower wrapping for portrait dialogue using the original script commands. Retained wider lines in the classroom and map.
 - Added a source build using the English JSON tables. A clean checkout reproduced the verified v0.1.22 ISO byte for byte.
 - Added the repository guide, noncommercial licenses and social preview using the Japanese PS2 cover from Play-Asia.
+
+## 0.8.0 - 2026-12-29
+- Prepared the first English release for SLPS-25519 revision 1.01. The rebuilt ISO matches the verified v0.1.22 image byte for byte.
+- Verified 364 executable records, 2,185 event records, 646 archive entries and the opening movie boundaries.

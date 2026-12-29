@@ -13,7 +13,7 @@ from insert_scenes import prepare
 from intertitles import intertitles
 from card_layout import patch_summary
 
-VERSION = "0.1.22"
+VERSION = "0.8.0"
 OUTPUT = WORK / "output" / f"Aquarion EN v{VERSION}.iso"
 WARNING = ('Accessing the PS2 memory card.|Turning off or resetting the PS2,|or inserting or removing the card|or controller may corrupt your data.')
 POOLS = {"profile": (0x30a958, 0x30c0b0), "voice": (0x30c2d0, 0x30d570)}

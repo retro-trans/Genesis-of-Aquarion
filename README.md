@@ -8,7 +8,7 @@ We welcome proofreading and playtesting, especially in later missions and altern
 
 ## Play it
 
-The first downloadable patch is pending. The current development build, v0.1.22, covers mission dialogue, briefings, menus, pilot profiles, objectives and battle captions. The animated title logo and staff roll remain in Japanese.
+The first English patch, v0.8.0, covers mission dialogue, briefings, menus, pilot profiles, objectives and battle captions. The animated title logo and staff roll remain in Japanese. See [Releases](https://github.com/retro-trans/Genesis-of-Aquarion/releases) for patch availability.
 
 ### Apply
 
@@ -18,7 +18,15 @@ You need an unmodified ISO from your own Japanese disc. The build checks the SHA
 | --- | ---: | --- |
 | SLPS-25519 rev 1.01 | 2,040,004,608 bytes | `06f398fbe099732ffdef5b250ce56aed5e283af8` |
 
-The source build reads `work/output/Sousei no Aquarion (Japan).iso` and creates `work/output/Aquarion EN v0.1.22.iso`. See [Using these tools](#using-these-tools) for the commands. The tested v0.1.22 output has SHA-256 `876918d8a13ced3cba547269df04d4dcebc5c39b79006150f315456df65f6b2a`.
+Use [Retro Trans](https://github.com/retro-trans/retro-trans-tools) **Automatic** with the original ISO and **Latest** when the game appears in the catalog. For manual installation, download `Aquarion-English-v0.8.0.xdelta` from the release and run this command in the folder containing both files.
+
+```powershell
+xdelta3 -d -s "Sousei no Aquarion (Japan).iso" "Aquarion-English-v0.8.0.xdelta" "Aquarion EN v0.8.0.iso"
+```
+
+The original ISO has SHA-256 `c14f6403d949a489a46fe59796ed3ab06719f16072d8981244c9de2523528e4f`. The English ISO has SHA-256 `876918d8a13ced3cba547269df04d4dcebc5c39b79006150f315456df65f6b2a`.
+
+The source build reads `work/output/Sousei no Aquarion (Japan).iso` and creates `work/output/Aquarion EN v0.8.0.iso`. See [Using these tools](#using-these-tools) for the commands.
 
 ## Check the translation
 
@@ -69,4 +77,4 @@ Players supply their own game. Noncommercial forks and further translations are 
 
 ## Status
 
-The v0.1.22 verifier checked 364 executable records, 2,185 event records and 646 archive entries. Headless playtesting cleared missions 1–3 across development builds and checked save, load and overwrite prompts. Later missions, the ending and real PS2 hardware still need testing. Human proofreading totals are unavailable. See the [changelog](docs/CHANGELOG.md).
+The v0.8.0 verifier checked 364 executable records, 2,185 event records and 646 archive entries. Headless playtesting cleared missions 1–3 across development builds and checked save, load and overwrite prompts. Later missions, the ending and real PS2 hardware still need testing. Human proofreading totals are unavailable. See the [changelog](docs/CHANGELOG.md).

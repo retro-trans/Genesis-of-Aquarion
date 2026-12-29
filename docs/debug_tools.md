@@ -7,9 +7,9 @@ python -X utf8 tools/aquarion.py
 python -X utf8 tools/scenes.py --show MPS_027
 python -X utf8 tools/debug.py record MPS_027.001
 python -X utf8 tools/debug.py record card.018
-python -X utf8 tools/debug.py play 0.1.22 boot-check 600 400 100 6:left 20 6:circle
+python -X utf8 tools/debug.py play 0.8.0 boot-check 600 400 100 6:left 20 6:circle
 python -X utf8 tools/debug.py play 0.1.10 info-check load:v110_controls 260 8:circle 240 8:select 80 8:circle 90
-python -X utf8 tools/debug.py play 0.1.22 card-check 600 600 180 160 --storage work/emulator/test-card
+python -X utf8 tools/debug.py play 0.8.0 card-check 600 600 180 160 --storage work/emulator/test-card
 python -X utf8 tools/debug.py play original trace-check 600 180 watch:0x419af0 until:400 clear
 ```
 
@@ -40,9 +40,9 @@ python -X utf8 tools/verify.py
 For a local patch round trip, create and apply the patch using xdelta3 on PATH. Use an unused path for the result. The two SHA-256 values should match.
 
 ```powershell
-xdelta3 -e -s 'work/output/Sousei no Aquarion (Japan).iso' 'work/output/Aquarion EN v0.1.22.iso' 'work/output/Aquarion EN v0.1.22.xdelta'
-xdelta3 -d -s 'work/output/Sousei no Aquarion (Japan).iso' 'work/output/Aquarion EN v0.1.22.xdelta' 'work/source/test.iso'
-Get-FileHash 'work/source/test.iso','work/output/Aquarion EN v0.1.22.iso'
+xdelta3 -e -s 'work/output/Sousei no Aquarion (Japan).iso' 'work/output/Aquarion EN v0.8.0.iso' 'work/output/Aquarion EN v0.8.0.xdelta'
+xdelta3 -d -s 'work/output/Sousei no Aquarion (Japan).iso' 'work/output/Aquarion EN v0.8.0.xdelta' 'work/source/test.iso'
+Get-FileHash 'work/source/test.iso','work/output/Aquarion EN v0.8.0.iso'
 ```
 
 The original working-file mode reads work/translation/en/*.txt when you omit --from-json. A fresh checkout uses the English JSON tables. The vertical bar represents a line break. BR and MPS rows follow source order, with the original speaker and first voice command inserted automatically. Any further voice changes retain their tokens. Source JSON contains Japanese and stays local. The generated English JSON carries record IDs and source hashes. The archive has a second copy of the file extent table in the ELF. Both copies must match.
